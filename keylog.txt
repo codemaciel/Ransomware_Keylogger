@@ -1,0 +1,12 @@
+blu
+ teste
+rnoteppa[BACKSPACE][BACKSPACE][Key.down][Key.down]
+
+
+ye[BACKSPACE][BACKSPACE]teste de kayload[BACKSPACE]f[BACKSPACE]g
+	[BACKSPACE]teste
+[Key.alt_l][Key.alt_l]	[Key.ctrl_l][Key.shift_r]Tets[BACKSPACE][BACKSPACE]tando chrome 
+[Key.ctrl_l][Key.ctrl_l][Key.ctrl_l]
+[Key.shift_r]Capi[BACKSPACE]itura[BACKSPACE][BACKSPACE][BACKSPACE]ando a s[BACKSPACE][BACKSPACE]s [BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]teste
+[Key.ctrl_l]teste[Key.ctrl_l]
+ teste[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][Key.ctrl_l]wq'''[Key.ctrl_l][Key.ctrl_l][Key.ctrl_l][Key.ctrl_l][Key.ctrl_l][Key.ctrl_l][Key.ctrl_l][Key.ctrl_l][Key.ctrl_l]
